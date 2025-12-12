@@ -1,0 +1,6 @@
+streamlit
+pillow
+pycryptodome
+google-generativeai
+python-dotenv
+numpy

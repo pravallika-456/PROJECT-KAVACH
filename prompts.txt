@@ -1,0 +1,2 @@
+Prompt 1: Write a Python script using pycryptodome to encrypt/decrypt text with AES-256. Use SHA-256 for key generation from a password.
+Prompt 2: Write a Python script using Pillow for LSB steganography to hide and reveal a string inside a PNG image without visual distortion.
